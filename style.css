@@ -122,3 +122,13 @@ main{max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
 .fav-film img{display:block;width:100%;max-width:260px;aspect-ratio:2/3;object-fit:cover;border:var(--bd);border-radius:10px;margin:auto;background:var(--cream)}
 .fav-film .fav-judul{text-align:center}
 @media (max-width:760px){.favorit{grid-template-columns:1fr}}
+
+.xl{border:var(--bd);border-radius:var(--r);box-shadow:5px 5px 0 var(--brown);background:var(--white);overflow:hidden}
+.xl-status{margin:0;padding:1.5rem;text-align:center}
+.xl-tabs{display:flex;gap:.4rem;padding:.6rem .6rem 0;background:var(--mustard);border-bottom:var(--bd);overflow-x:auto}
+.xl-tabs button{font:500 .88rem "Rubik",sans-serif;padding:.45rem .9rem;border:2px solid var(--brown);border-bottom:0;border-radius:10px 10px 0 0;background:var(--cream);color:var(--brown);cursor:pointer;white-space:nowrap}
+.xl-tabs button[aria-selected="true"]{background:var(--white);font-weight:700}
+.xl-isi{overflow:auto}
+.xl-isi table{border-collapse:collapse;font-size:.88rem;min-width:100%}
+.xl-isi td,.xl-isi th{border:1px solid rgba(42,20,8,.25);padding:.3rem .6rem;white-space:nowrap;text-align:left}
+.xl-isi tr:first-child td{background:var(--cream);font-weight:700;position:sticky;top:0}

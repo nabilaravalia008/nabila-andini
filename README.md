@@ -20,8 +20,8 @@ Buka `script.js`, edit objek `CONFIG` di bagian atas:
 1. **Biodata**: ubah nama, NIM, dan data lainnya di `profil`.
 2. **Foto**: taruh file di `assets/foto/` dan sesuaikan nama file serta keterangan di `galeri`.
 3. **Tugas**: isi `url` pada setiap item. Item kosong tampil sebagai placeholder.
-4. **File Excel PIECES**: taruh file `.xlsx` di folder `files/`, lalu sesuaikan nama file pada `url`.
-   Contoh: `files/pieces-shopeepay.xlsx` dan `files/pieces-tugas-akhir.xlsx`.
+4. **File Excel PIECES (Tugas 3)**: taruh file `.xlsx` di folder `files/`, lalu sesuaikan nama file pada `url`.
+   Contoh: `files/pieces-shopeepay.xlsx`.
 
 ## Link apa yang dipakai
 

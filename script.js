@@ -55,15 +55,15 @@ const CONFIG = {
       item: [
         { jenis: "form",   judul: "Google Form", url: "https://docs.google.com/forms/d/e/1FAIpQLSfPPy07XdBjWNvOQRVjJ-RGY4T0AvWy4w4R68wv3zNihSM0Mg/viewform?usp=sharing&ouid=102976394600611127366" },
         { jenis: "sheet",  judul: "Spreadsheet Jawaban", url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTmWp2s8MP11eLVNicDNXuoa0fuAdI0KebtCgY5EeL1cnWRfj4LKlpp1kOL9b4zz0Q_LN2BVnZJDfe9/pub?output=ods" },
-        { jenis: "looker", judul: "Visualisasi Looker Studio", url: "https://lookerstudio.google.com/embed/reporting/c006706b-a175-48d5-aa8e-0d752ffe09cd/page/ll1DG" }
+        { jenis: "looker", judul: "Visualisasi Looker Studio", url: "https://lookerstudio.google.com/embed/reporting/66f0d8ff-0a47-46c5-a738-05ce7f562a94/page/3q1DG" }
       ]
     },
     {
       no: 3, judul: "ANALISIS KEPUASAN PENGGUNAAN DOMPET DIGITAL SHOPEEPAY",
       item: [
-        { jenis: "form",   judul: "Google Form", url: "" },
-        { jenis: "sheet",  judul: "Spreadsheet Jawaban", url: "" },
-        { jenis: "looker", judul: "Visualisasi Looker Studio", url: "" },
+        { jenis: "form",   judul: "Google Form", url: "https://docs.google.com/forms/d/e/1FAIpQLSdweRWMeRkTwj4-hYV7gxNtWcL59GA4QtgWCTpwmKbuBKO9kQ/viewform" },
+        { jenis: "sheet",  judul: "Spreadsheet Jawaban", url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQaW7qG12e8Epd33fWGhpfTjHEGSG9oWadkeLzMoBLJJril7iBGwfZ3ybzNIM2SopqA-soM3hkyX-Pt/pub?output=ods" },
+        { jenis: "looker", judul: "Visualisasi Looker Studio", url: "https://lookerstudio.google.com/embed/reporting/c006706b-a175-48d5-aa8e-0d752ffe09cd/page/ll1DG" },
         { jenis: "excel",  judul: "Analisis PIECES (Excel)", url: "files/pieces-shopeepay.xlsx" }
       ]
     },
@@ -71,25 +71,24 @@ const CONFIG = {
       no: 4, judul: "TUGAS AKHIR INDIVIDU",
       bagian: [
         { judul: "DATA TAMU KELOMPOK", item: [
-          { jenis: "form",   judul: "Google Form Data Tamu Kelompok", url: "" },
-          { jenis: "sheet",  judul: "Spreadsheet Jawaban Data Tamu Kelompok", url: "" },
-          { jenis: "looker", judul: "Visualisasi Data Looker Studio", url: "" }
+          { jenis: "form",   judul: "Google Form Data Tamu Kelompok", url: "https://docs.google.com/forms/d/e/1FAIpQLScW1ylBc68A6SwJ1bHPKueExU6WOpl_j5zKDWs2Lare1kP4iQ/viewform" },
+          { jenis: "sheet",  judul: "Spreadsheet Jawaban Data Tamu Kelompok", url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSsoOuLNB_kRUUeRrLgFs_oZ2AG5-bD9kieQUCO6DUPH6R70O08f2dUo6buHBbDzT1CcV-YFUjD67mC/pub?output=ods" },
+          { jenis: "looker", judul: "Visualisasi Data Looker Studio", url: "https://lookerstudio.google.com/embed/reporting/7e818ad3-cf63-4f89-a144-bba0e2c5db1e" }
         ]},
-        { judul: "DATA AGENDA SURAT", item: [
-          { jenis: "form",   judul: "Google Form Data Agenda Surat", url: "" },
-          { jenis: "sheet",  judul: "Spreadsheet Jawaban Data Agenda Surat", url: "" },
-          { jenis: "looker", judul: "Visualisasi Data Looker Studio", url: "" }
+        { judul: "DATA AGENDA SURAT KELOMPOK", item: [
+          { jenis: "form",   judul: "Google Form Data Agenda Surat", url: "https://docs.google.com/forms/d/e/1FAIpQLSffVTWBN17PswY4WufUhkv5bpZkxzCfbep0CGVtvXebRiECWg/viewform" },
+          { jenis: "sheet",  judul: "Spreadsheet Jawaban Data Agenda Surat", url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSp202zPDc9-i8mvsFUKWUeuxF5VSxoFwxJ7c472id1h72swQfDRVQ9VwTrEaqBcROd0mUdPQyTcOPH/pub?output=ods" },
+          { jenis: "looker", judul: "Visualisasi Data Looker Studio", url: "https://lookerstudio.google.com/embed/reporting/ff6b0bf5-75bb-42d9-97d4-788206c79265" }
         ]},
         { judul: "DATA NOTULEN RAPAT", item: [
-          { jenis: "form",   judul: "Google Form Data Notulen Rapat", url: "" },
-          { jenis: "sheet",  judul: "Spreadsheet Jawaban Data Notulen Rapat", url: "" },
-          { jenis: "looker", judul: "Visualisasi Data Looker Studio", url: "" }
+          { jenis: "form",   judul: "Google Form Data Notulen Rapat", url: "https://docs.google.com/forms/d/e/1FAIpQLSeEyFY2bGhgDLc1KvUfIi8JW_lU4-QgyB7ietLjgzwVS2uZIw/viewform" },
+          { jenis: "sheet",  judul: "Spreadsheet Jawaban Data Notulen Rapat", url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTHasSy5VTEn587fQpCY5p6Pjh3ZwXYWD8IFT7G6GhqdTOn6w0t-tjF0dfYHkg7p2pKRRa2ZAFoDoZJ/pub?output=ods" },
+          { jenis: "looker", judul: "Visualisasi Data Looker Studio", url: "https://lookerstudio.google.com/embed/reporting/11f06dc9-1f59-47df-9e51-84bbe6f9a542/page/page_12345" }
         ]},
         { judul: "ANALISIS KEPUASAN TERHADAP DATA TAMU KELOMPOK, AGENDA SURAT, DAN NOTULEN RAPAT", item: [
-          { jenis: "form",   judul: "Google Form Analisis Kepuasan", url: "" },
-          { jenis: "sheet",  judul: "Spreadsheet Jawaban", url: "" },
-          { jenis: "looker", judul: "Visualisasi Data Looker Studio", url: "" },
-          { jenis: "excel",  judul: "Hasil Analisis PIECES (Excel)", url: "files/pieces-tugas-akhir.xlsx" }
+          { jenis: "form",   judul: "Google Form Analisis Kepuasan", url: "https://docs.google.com/forms/d/e/1FAIpQLSftYtdEAmkSBXPqbB_U7Lt1IZGf0iBsi5Xae7GcgPMr1ebaPg/viewform" },
+          { jenis: "sheet",  judul: "Spreadsheet Jawaban", url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQl6_5QymNUs8FpUGVQv_eJAqwbvNV-OrpkAckUSs0paP4XJqRRYW7q2eC1wWPYtYfM2tgVZCjGP9Vz/pub?output=ods" },
+          { jenis: "looker", judul: "Visualisasi Data Looker Studio", url: "https://lookerstudio.google.com/embed/reporting/66fbba34-36e3-403d-8156-a3865828eaf9/page/page_12345" }
         ]}
       ]
     },
@@ -221,6 +220,42 @@ function renderLink(item) {
       el("a", { class: "btn", href: item.url, target: "_blank", rel: "noopener", text: "Buka website" })));
 }
 
+/* ---- File Excel tampil langsung di halaman (dibaca & digambar ulang, tanpa iframe) ---- */
+let sheetJsMuat = null;
+function muatSheetJs() {
+  if (window.XLSX) return Promise.resolve();
+  return sheetJsMuat || (sheetJsMuat = new Promise((ok, gagal) => {
+    const sc = el("script", { src: "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" });
+    sc.onload = ok; sc.onerror = gagal; document.head.append(sc);
+  }));
+}
+function renderExcel(item) {
+  if (!item.url) return placeholder(item);
+  if (/drive\.google\.com/.test(item.url)) return renderEmbed(item);
+  const box = el("div", { class: "xl" }, el("p", { class: "xl-status", text: "Memuat file Excel…" }));
+  const tinggi = item.tinggi || 560;
+  Promise.all([muatSheetJs(), fetch(item.url).then(r => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })])
+    .then(([, buf]) => {
+      const wb = XLSX.read(buf, { type: "array" });
+      const tabs = el("div", { class: "xl-tabs", role: "tablist" });
+      const isi = el("div", { class: "xl-isi", style: `max-height:${tinggi}px` });
+      const tampil = i => {
+        isi.innerHTML = XLSX.utils.sheet_to_html(wb.Sheets[wb.SheetNames[i]], { header: "", footer: "" });
+        isi.querySelectorAll("table").forEach(t => t.removeAttribute("id"));
+        [...tabs.children].forEach((b, j) => b.setAttribute("aria-selected", j === i));
+      };
+      wb.SheetNames.forEach((n, i) => tabs.append(el("button", { type: "button", role: "tab", text: n })));
+      tabs.addEventListener("click", e => { const i = [...tabs.children].indexOf(e.target); if (i >= 0) tampil(i); });
+      box.replaceChildren(tabs, isi); tampil(0);
+    })
+    .catch(() => {
+      box.replaceChildren(el("p", { class: "xl-status" },
+        "File Excel tidak dapat ditampilkan di sini (biasanya karena halaman dibuka langsung dari komputer). Buka lewat alamat GitHub Pages, atau ",
+        el("a", { href: item.url, text: "unduh file-nya" }), "."));
+    });
+  return box;
+}
+
 function renderItem(item, level = "h4") {
   const wrap = el("div", { class: "sub" });
   const bar = el("div", { class: "sub-bar" }, el(level, { text: item.judul }));
@@ -228,7 +263,7 @@ function renderItem(item, level = "h4") {
     bar.append(el("a", { href: bukaLink(item.jenis, item.url), target: "_blank", rel: "noopener",
       text: item.jenis === "excel" ? "Unduh file" : "Buka di tab baru" }));
   }
-  wrap.append(bar, item.jenis === "github" ? renderGithub(item) : item.jenis === "link" ? renderLink(item) : renderEmbed(item));
+  wrap.append(bar, item.jenis === "github" ? renderGithub(item) : item.jenis === "link" ? renderLink(item) : item.jenis === "excel" ? renderExcel(item) : renderEmbed(item));
   return wrap;
 }
 
